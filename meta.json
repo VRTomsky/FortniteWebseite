@@ -1,0 +1,33 @@
+{
+  "built": "2026-12-05T13:19:05.726Z",
+  "build": "++Fortnite+Release-43.11-CL-60803671",
+  "buildDate": "2026-11-24T14:51:34Z",
+  "chapter": 7,
+  "season": 5,
+  "seasonNumber": 43,
+  "counts": {
+    "backpack": 2724,
+    "banner": 103,
+    "petcarrier": 18,
+    "pet": 17,
+    "pickaxe": 2387,
+    "outfit": 3074,
+    "wrap": 1236,
+    "sidekick": 91,
+    "contrail": 274,
+    "glider": 761,
+    "emote": 2188,
+    "emoji": 900,
+    "loadingscreen": 1154,
+    "music": 224,
+    "shoe": 424,
+    "aura": 49,
+    "spray": 1250,
+    "toy": 23
+  },
+  "shop": {
+    "date": "2026-12-05T00:00:00Z",
+    "hash": "8cc2698dfae8a0f2",
+    "entries": 414
+  }
+}
