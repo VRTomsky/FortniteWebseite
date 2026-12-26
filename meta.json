@@ -1,0 +1,33 @@
+{
+  "built": "2026-12-26T17:39:52.325Z",
+  "build": "++Fortnite+Release-44.10-CL-61568780",
+  "buildDate": "2026-12-17T09:01:15Z",
+  "chapter": 8,
+  "season": 1,
+  "seasonNumber": 44,
+  "counts": {
+    "backpack": 2785,
+    "banner": 103,
+    "petcarrier": 18,
+    "pet": 17,
+    "pickaxe": 2445,
+    "outfit": 3131,
+    "wrap": 1261,
+    "sidekick": 101,
+    "contrail": 281,
+    "glider": 773,
+    "emote": 2234,
+    "emoji": 924,
+    "loadingscreen": 1178,
+    "music": 224,
+    "shoe": 431,
+    "aura": 49,
+    "spray": 1286,
+    "toy": 23
+  },
+  "shop": {
+    "date": "2026-12-26T00:00:00Z",
+    "hash": "8c0cbc56e560c9da",
+    "entries": 471
+  }
+}
